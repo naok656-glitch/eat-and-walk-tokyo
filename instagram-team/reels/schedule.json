@@ -199,11 +199,6 @@
       "published_at": "2026-11-21T20:04+09:00"
     },
     {
-      "dir": "20261122-battery-flight",
-      "at": "2026-11-22T20:00+09:00",
-      "approved": true
-    },
-    {
       "dir": "20261123-rakuten-sale-dates",
       "at": "2026-11-23T20:00+09:00",
       "approved": true,
@@ -220,21 +215,39 @@
     {
       "dir": "20261126-black-friday-winter",
       "at": "2026-11-26T20:00+09:00",
-      "approved": true
+      "approved": true,
+      "published_media_id": "17941135566126822",
+      "published_at": "2026-11-26T20:03+09:00"
     },
     {
       "dir": "20261127-furusato-limit",
       "at": "2026-11-27T20:00+09:00",
-      "approved": true
+      "approved": true,
+      "published_media_id": "18117622832019542",
+      "published_at": "2026-11-27T20:04+09:00"
     },
     {
       "dir": "20261128-suitcase-mistakes",
       "at": "2026-11-28T20:00+09:00",
-      "approved": true
+      "approved": true,
+      "published_media_id": "17981683200149927",
+      "published_at": "2026-11-28T20:04+09:00"
     },
     {
       "dir": "20261130-year-end-bath",
       "at": "2026-11-30T20:00+09:00",
+      "approved": true,
+      "published_media_id": "17999478660101803",
+      "published_at": "2026-11-30T20:03+09:00"
+    },
+    {
+      "dir": "20261209-furusato-last-check",
+      "at": "2026-12-09T20:00+09:00",
+      "approved": true
+    },
+    {
+      "dir": "20261122-battery-flight",
+      "at": "2026-12-10T20:00+09:00",
       "approved": true
     }
   ]
